@@ -15,7 +15,7 @@ EStensaku の洗練版で、決まりはそれぞれ1か所にだけ書く。
 |---|---|
 | `CLAUDE.md` | 入口。読む順番と、個人情報の扱い |
 | `.claude/commands/ES作成.md` | 手順はこの1枚だけ |
-| `.claude/skills/es-debate/SKILL.md` | 提案役と反論役の1往復の議論 |
+| `.claude/skills/es-debate/SKILL.md` | 提案役と反論役の議論と採点 |
 | `docs/書き方.md` | 書き方の点検表 |
 | `templates/es_facts.md` | 事実の正本の形 |
 | `templates/es.md` | ESの保存の形 |
